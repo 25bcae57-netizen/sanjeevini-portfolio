@@ -1,0 +1,178 @@
+<!-- ================= PROMPT FOR ANTIGRAVITY =================
+Use this prompt in Antigravity editor to generate the website:
+
+"Create a modern responsive portfolio website for a student named Sanjeevini.
+Hero section: artistic woman's face with abstract art background.
+Title: Student | BCA
+Tagline: I’m pursuing BCA and I do lots of tasks that involve creativity.
+Sections:
+Home, About, Skills, Projects, Education, Contact, Connect
+
+About:
+Hello! I am Sanjeevini, a BCA student with a strong interest in programming and creative work.
+
+Skills:
+C Language, C++, Python, HTML
+
+Projects:
+Website created using HTML with creative layout.
+
+Education:
+BCA – Expected year of completion 2028
+
+Contact:
+Phone: +91 7022044020
+
+Connect:
+Email: ssanjeevini2006@gmail.com
+LinkedIn: https://www.linkedin.com/in/s-r-sanjeevini-843183330
+
+Design style: modern, artistic, creative, student portfolio, dark theme, responsive, smooth scroll, animations.
+Files required: index.html, style.css, script.js"
+====================================================== -->
+
+
+<!-- ================= index.html ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sanjeevini | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <h1>Sanjeevini</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#connect">Connect</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h2>Sanjeevini</h2>
+    <h3>Student | BCA</h3>
+    <p>Creative BCA student passionate about technology and design.</p>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>Hello! I am Sanjeevini, a BCA student with a strong interest in programming and creative work.</p>
+</section>
+
+<section id="skills" class="section">
+  <h2>Skills</h2>
+  <ul class="simple-list">
+    <li>C Language</li>
+    <li>C++</li>
+    <li>Python</li>
+    <li>HTML</li>
+  </ul>
+</section>
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <p>Website created using HTML with creative layout.</p>
+</section>
+
+<section id="education" class="section">
+  <h2>Education</h2>
+  <p>BCA – Expected Year of Completion: 2028</p>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>📞 +91 7022044020</p>
+</section>
+
+<section id="connect" class="section">
+  <h2>Connect</h2>
+  <p>📧 ssanjeevini2006@gmail.com</p>
+  <p>🔗 linkedin.com/in/s-r-sanjeevini-843183330</p>
+</section>
+
+<footer>
+  <p>© 2026 Sanjeevini</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+/* ================= style.css ================= */
+body{
+  margin:0;
+  font-family:Segoe UI,Arial;
+  background:#0a0f2c;
+  color:white;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  position:fixed;
+  width:100%;
+  background:#0a0f2c;
+}
+
+nav h1{color:#7c7cff;font-weight:600}
+
+nav ul{display:flex;gap:18px;list-style:none}
+nav a{color:white;text-decoration:none;font-size:14px}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:linear-gradient(rgba(10,15,44,0.7),rgba(10,15,44,0.9)),url('https://images.unsplash.com/featured/?woman,art,abstract') center/cover;
+}
+
+.hero-content h2{font-size:48px;margin:0}
+.hero-content h3{font-weight:400;color:#b3b3ff}
+
+.section{
+  padding:70px 15%;
+  text-align:center;
+}
+
+.section h2{color:#7c7cff;margin-bottom:15px}
+
+.simple-list{
+  list-style:none;
+  padding:0;
+}
+.simple-list li{
+  padding:8px 0;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#060a1f;
+  color:#aaa;
+}
+
+
+// ================= script.js =================
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href')).scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
